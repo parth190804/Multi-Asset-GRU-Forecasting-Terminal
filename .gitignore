@@ -1,0 +1,14 @@
+# Python bytecode and caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Streamlit operational caches
+.streamlit/
+
+# IDE settings
+.vscode/
+
+# Hidden operating system files
+.DS_Store
+Thumbs.db
